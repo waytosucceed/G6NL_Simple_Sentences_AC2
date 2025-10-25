@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which sentence is in the simple present tense?",
+    "options": ["He played soccer yesterday.", "She will dance tomorrow.", "They eat breakfast every morning.", "We went to the park last week."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which sentence is in the simple present tense?",
+    "options": ["The library opens at 9 AM every day.", "We will celebrate her birthday next week.", "The train arrived late yesterday.", "They moved to a new house last month."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which sentence is in simple future tense?",
+    "options": ["She sings in the choir.", "We will visit our grandparents next week.", "They played basketball last night.", "He studied for his test."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Which sentence is in the simple past tense?",
+    "options": ["She sings in the choir every Sunday.", "They will travel to Europe next summer.", "We watched a movie last night.", "He always eats cereal for breakfast."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Which sentence uses tenses incorrectly?",
+    "options": ["The sun rises in the east and sets in the west.", "Water boils at 100 degrees Celsius and froze at 0 degrees.", "Plants need sunlight to grow and produce oxygen.", "Seasons change throughout the year and affect weather patterns."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which sentence is in the simple present tense?",
+    "options": ["The sun rose at 6 AM.", "The dog barks at the mailman.", "We will eat dinner at 7 PM.", "She wrote a letter to her friend."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "In the simple future tense, we always use 'will' before the main verb.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "In the simple present tense, we add '-s' or '-es' to the verb for all subjects.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "The simple past tense always ends with '-ed'.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "The simple future tense can only be formed using 'will'.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which verb form completes this sentence in the simple past tense?<br> Yesterday, the children _____ in the park.",
+    "options": ["play", "plays", "played", "will play"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which verb form completes this sentence in the simple present tense?<br> The sun _____ in the east.",
+    "options": ["rose", "rises", "will rise", "rising"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Fill in the blank with the correct simple future tense:<br> Next year, I _____ high school.",
+    "options": ["start", "started", "will start", "starts"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which verb form completes this sentence in simple future tense? Tomorrow, the weather _____ sunny.",
+    "options": ["is", "was", "will be", "being"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Fill in the blank with the correct simple past tense verb:<br> Last week, they _____ a new car.",
+    "options": ["buy", "bought", "will buy", "buys"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Fill in the blank with the correct simple past tense verb:<br> Yesterday, I _____ to the store.",
+    "options": ["go", "went", "goes", "going"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Which verb form completes this sentence in simple past tense? Last summer, we _____ to the beach every weekend.",
+    "options": ["go", "went", "will go", "goes"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Fill in the blank with the correct simple future tense:<br> Tomorrow, they _____ a new car.",
+    "options": ["buy", "bought", "will buy", "buys"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Which verb form completes this sentence in the simple present tense?<br> The Earth _____ around the Sun.",
+    "options": ["revolved", "revolves", "will revolve", "revolving"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Fill in the blank with the correct simple past tense verb:<br> Last night, she _____ her homework.",
+    "options": ["do", "does", "did", "will do"],
+    "correct": 2
+  }
+]
